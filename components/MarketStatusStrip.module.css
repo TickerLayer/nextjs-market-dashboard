@@ -1,0 +1,82 @@
+.strip {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+/* Narrow screens: one row per market. Wider: three columns, one per market. */
+.list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.875rem 0;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 4.75rem auto minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.market {
+  color: var(--muted);
+}
+
+.state {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.state[data-tone="open"] .dot {
+  background: var(--up);
+}
+
+.state[data-tone="extended"] .dot {
+  background: var(--extended);
+}
+
+.state[data-tone="closed"] .dot {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--muted);
+}
+
+.next {
+  color: var(--muted);
+}
+
+.error {
+  padding: 0.875rem 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 561px) {
+  .list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    padding: 1rem 0;
+  }
+
+  .item {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.125rem;
+  }
+
+  .market {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+}

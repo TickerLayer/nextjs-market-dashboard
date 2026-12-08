@@ -1,0 +1,33 @@
+{
+  "name": "nextjs-market-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Next.js market data dashboard starter built on the TickerLayer REST API.",
+  "author": "TickerLayer",
+  "license": "MIT",
+  "homepage": "https://tickerlayer.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TickerLayer/nextjs-market-dashboard.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
